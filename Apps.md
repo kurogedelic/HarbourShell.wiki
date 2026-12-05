@@ -10,7 +10,9 @@
 - **Files** (ファイル): browse files from your home folder. Copy, cut, paste, rename, delete to the Trash.
 - **Images** (画像): view pictures in `~/Pictures` (png, jpg, bmp, gif), in colour or in 4 tones.
 - **Infoscope**: channels in tabs. News reads RSS / Atom feeds. Search finds file names on the device and sends a web search to the Browser.
-- **Interceptor**: a signal dashboard: Ethernet, Bluetooth, BLE, IR, USB and MIDI. BLE scan, IR decoding and MIDI input are not verified on the device yet.
+- **Devices**: what is plugged in or wired to the Cardputer. Tools: Devices (a tree of devices, USB), Ports (Serial, I2C, GPIO, 1-Wire, Grove), Sensors (a sensor log saved as CSV; CO2 and air pressure from the matching units) and Audio. Audio has Tone (a tone generator), Input (level, waveform, spectrum, pitch), Tuner (the note, a needle, A4 from 415 to 466 Hz) and Cards (sound cards). It opens on its tab strip. See the [guide](https://github.com/kurogedelic/HarbourShell/blob/main/docs/GUIDE.md).
+- **Interceptor**: the wireless and network side. It only observes. Tools: Network (ETH, LAN, Ping, Link), Wireless (Wi-Fi, BT, BLE, IR), Signals (OSC) and Capture. Capture lists this device's own connections (Conns: peer, service, the program or systemd service, how busy) and listening ports (Open: who can reach each). No packets are read. IR reads the common remote formats, names the buttons from an open database and shows an air conditioner's state. Return on a Wi-Fi network, a BT or BLE device, a USB device or a LAN device opens a card with what you can do. It opens on its tab strip. See the [guide](https://github.com/kurogedelic/HarbourShell/blob/main/docs/GUIDE.md).
+- **MIDI**: Listen (incoming messages), Play (send notes from the keyboard, with channel, velocity, program, controller and bend), Connect (ALSA MIDI ports) and Library (SysEx files from `~/Documents/SysEx`: send, record incoming dumps, identity request). It opens on its tab strip. See the [guide](https://github.com/kurogedelic/HarbourShell/blob/main/docs/GUIDE.md).
 - **Monitor** (モニタ): live system numbers on six pages: Summary, CPU, Memory, Power, Net, Disk.
 - **Music** (音楽): plays music in `~/Music`. Track list and Now Playing.
 - **Paint** (ペイント): a 1-bit paint program. 12 tools, patterns, zoom. Works with the keyboard alone or a mouse.
@@ -22,6 +24,14 @@
 - **Text Editor** (テキスト): edit text files. It asks to save unsaved changes.
 - **Timer** (タイマ): a stopwatch with laps, and a countdown timer.
 - **Voice Memo** (ボイスメモ): records from the built-in microphone or a USB audio device. Files go to `~/Music/Recordings`.
+
+## Tools with tabs, find and save
+
+Devices, MIDI, Interceptor and Infoscope open on their tab strip. See [Keys](Keys) for how to move in and out.
+
+- Key hints: after a short pause a row of key caps slides up, once per screen. Settings > Display > Key hints: After a pause, Always or Off.
+- On any list, `/` finds a row as you type. `S` saves the list as a CSV file in Documents.
+- While something loads (Infoscope, Browser, Radio, HarbourTalk, Interceptor), a turning circle or a sliding bar shows instead of words.
 
 ## Apps from the official launcher
 

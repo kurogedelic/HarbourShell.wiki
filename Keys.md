@@ -43,11 +43,38 @@ You can turn it off in Settings > Agent.
 
 ## Tabs inside apps
 
-In apps with tabs (Monitor, Infoscope, Interceptor, Timer, Voice Memo, and Radio's two modes):
+In apps with tabs (Monitor, Infoscope, Interceptor, Devices, MIDI, Timer, Voice Memo, and Radio's two modes):
 
 - Tab / Shift+Tab: next / previous tab.
 - Left / Right do the same where the page has no other use for them.
 - Number keys where the app has them (Monitor 1-6, Infoscope 1-4, Voice Memo 1-2).
+
+## Tools with a tab strip
+
+Interceptor, Devices, MIDI and Infoscope open on their tab strip:
+
+- Left / Right (or a digit) choose a tab. The chosen tab is drawn solid.
+- Return or Down goes into the page. The page has its own keys, shown at the foot of the screen. Tab moves to the next tab.
+- Esc steps out one level at a time: page, tabs, tools.
+- The app opens on the tool you used last.
+
+## Letters for every control
+
+Symbol keys need Sym on this keyboard, so every control has a letter key too. The symbol keys still work.
+
+| Key | Does |
+|---|---|
+| F / X / Z / C | Up / Down / Left / Right |
+| J / K | Make the chosen value smaller / bigger. Hold for bigger steps. |
+| N / Shift+N | Next / previous item |
+
+This covers Paint (brush size), Graph (zoom), Calendar (month), Timer, Tone, Tuner and MIDI Play.
+
+## Find and save, key hints
+
+- `/` on a list finds a row as you type. Up / Down go to the next match, Return keeps the row, Esc goes back.
+- `S` saves the list as a CSV file in Documents.
+- Key hints: a row of key caps slides up after a short pause. Change it in Settings > Display > Key hints.
 
 ## Lock screen
 
